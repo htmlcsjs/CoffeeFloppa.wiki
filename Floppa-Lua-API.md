@@ -23,7 +23,8 @@ This is a table that holds the information about a channel depending on the type
 ### GUILD_TEXT channels
 * `rate_limit` -> the rate limit on the channel. doesn't affect some users + bots
 * `is_nsfw` -> if the channel is nsfw.
-* `last_messages` -> return the latest 20 messages sent in the channel.
+* ~~`last_messages` -> return the latest 20 messages sent in the channel.~~ not in currently due to lag issues.
+* `last_message` -> the id of the last message sent.
 * `topic` -> the topic of the channel if it present.
 * `category` -> the category the channel is in if it is in one.
 * `name` -> name of the channel.
