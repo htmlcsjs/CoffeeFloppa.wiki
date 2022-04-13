@@ -11,11 +11,11 @@ The root object contains:
 
 ## Message Object
 This is a table that holds information about a message:
-* `author` -> the author of the messages id, if applicable.
+* `author` -> (optional) an user object representing the author of the messages 
 * `id` -> the id of the message.
-* `channel` -> the id of the channel the message was sent in.
+* `channel` -> a channel object of the channel the message was sent in.
 * `content` -> a string representing the content of the message.
-* `attachment` -> an array of the urls for any attachments. not present if there is no attachments.
+* `attachments` -> a list of the urls for any attachments. not present if there is no attachments.
 * `flags` -> a list of any flags the message has. a list of flags can be found [here](https://javadoc.io/static/com.discord4j/discord4j-core/3.2.2/discord4j/core/object/entity/Message.Flag.html).
 
 ## Channel Object 
