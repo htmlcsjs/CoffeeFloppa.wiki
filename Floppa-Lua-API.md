@@ -8,6 +8,7 @@ The root object contains:
 * `get_channel` -> a function that returns a channel object from a channel id.
 ### currently wip
 * `get_user` -> a function that returns a user object from a user id.
+* `get_role` -> a function that returns a role object from a role id.
 
 ## Message Object
 This is a table that holds information about a message:
@@ -59,3 +60,16 @@ This is a table that holds information about a user
 * `roles` -> a list of role ids for any roles the user might have.
 * `tag` -> the users tag. e.g. `floppa#1234`
 * `username` -> the users username. e.g. `floppa` from `floppa#1234`.
+
+## Role Object
+This is a table containing information about a role.
+* `name` -> the name of the role.
+* `id` -> the id of the role.
+* `colour` -> the colour of the role.
+* `permissions` -> the permissions the role has. see [here](https://discord.com/developers/docs/topics/permissions) for more info.
+* `nitro_role` -> whether the role is the role given to nitro boosters.
+* `bot_id` -> (optional) the id of the bot that the role represents.
+* `integration_id` -> (optional) the id of the integration that the role represents.
+* `is_everyone` -> does the role represent everyone.
+* `is_separated` -> is this role separated on the user list.
+* `is_mentionable` -> can this role be mentioned.
