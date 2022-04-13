@@ -15,7 +15,7 @@ This is a table that holds information about a message:
 * `author` -> (optional) an user object representing the author of the messages 
 * `id` -> the id of the message.
 * `channel` -> a channel object of the channel the message was sent in.
-* `content` -> a string representing the content of the message.
+* `contents` -> a string representing the content of the message.
 * `attachments` -> a list of the urls for any attachments. not present if there is no attachments.
 * `flags` -> a list of any flags the message has. a list of flags can be found [here](https://javadoc.io/static/com.discord4j/discord4j-core/3.2.2/discord4j/core/object/entity/Message.Flag.html).
 
