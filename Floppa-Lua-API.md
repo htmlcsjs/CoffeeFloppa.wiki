@@ -9,6 +9,7 @@ The root object contains:
 ### currently wip
 * `get_user` -> a function that returns a user object from a user id.
 * `get_role` -> a function that returns a role object from a role id.
+* `send_message` -> a function that sends a message, whith a limit of 5.
 
 ## Message Object
 This is a table that holds information about a message:
@@ -73,3 +74,32 @@ This is a table containing information about a role.
 * `is_everyone` -> does the role represent everyone.
 * `is_separated` -> is this role separated on the user list.
 * `is_mentionable` -> can this role be mentioned.
+
+## send_message function
+If the input object is a string, it is used as the message contents for the message, However, if the object is a table, it must be formatted like this:
+* `content` -> the contents of the message.
+* `file` -> a table to describe an attachment sent along.
+  * `data` -> the data of the file, being a string or a `Buffer` object.
+  * `name` -> name of the file, falls back to `unknown.txt` if it is invalid.
+* `embed` -> a table describing an embed to be sent.
+  * `author` -> either a string for the author's name, or a table
+    * `name` -> name of the author.
+    * `url` -> url of the author.
+    * `icon_url` -> url to be shown as an icon for the author.
+  * `colour` -> colour at the side of the embed.
+  * `description` -> string to be used as a description.
+  * `image` -> url to an image to be shown.
+  * `thumbnail` -> url to a thumbnail image.
+  * `title` -> string to be used as the title.
+  * `url` -> url of the embed (makes the title clickable).
+  * `timestamp` -> int representing a uinux timestamp
+  * `footer`-> either a string for the footer's body, or a table:
+    * `body` -> body of the footer.
+    * `icon_url` -> url to be shown as an icon for the footer.
+  * `fields` -> an array of field object for the fields of the embed:
+    * `name` -> the field name.
+    * `body` -> the body of the field.
+    * `inline` -> optional bool for weather the field is inline or not.
+
+
+stay :trollface: 
